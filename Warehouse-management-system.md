@@ -12,3 +12,13 @@ It is a personal project to develop a solution on the logistics world using my e
 
 ![](https://raw.githubusercontent.com/Alexisrk/WarehouseManagementSystem/master/Untitled%20Diagram.png)
 
+### Server side
+* Dao layer: It is the ORM to handle the data on the DB.
+* Communication layer: This is the responsable to connect the application with the other systems using TCP/IP telegrams.
+* Core modules: They are the basic logistic modules to operate materials on a yard.
+* Custom modules: In this section are the custom specifications of the yard management.
+* Presentation: This is a layer to process the data to sending on the client side.
+
+### Client side
+* The is a MVC web application using JQuery, Boostrap, Angular and SignalR.
+ 
